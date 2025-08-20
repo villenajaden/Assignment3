@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artist Portfolio - Jaden Villena</title>
+
+  <style>
+    
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+    }
+
+    header {
+      background: #222;
+      color: #fff;
+      padding: 1rem 2rem;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+   
+    #hero {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      height: 100vh;
+      background: url('images/hero-bg.jpg') no-repeat center center/cover;
+      color: white;
+    }
+
+    #hero h1 {
+      font-size: 3rem;
+      margin-bottom: 1rem;
+    }
+
+    #hero p {
+      max-width: 600px;
+    }
+
+    
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .gallery img {
+      width: 100%;
+      border-radius: 10px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+
+    
+    section {
+      padding: 60px;
+      text-align: center;
+    }
+
+    section:nth-child(even) {
+      background: #f9f9f9;
+    }
+
+    section h2 {
+      margin-bottom: 20px;
+    }
+
+    section p {
+      max-width: 700px;
+      margin: auto;
+    }
+
+   
+    #contact form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    #contact input,
+    #contact textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      font-size: 1rem;
+    }
+
+    #contact button {
+      background: #222;
+      color: white;
+      border: none;
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    #contact button:hover {
+      background: #444;
+    }
+
+    
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <ul>
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#gallery">Portfolio</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#geography">Geography</a></li>
+        <li><a href="#lifestyle">Lifestyle</a></li>
+        <li><a href="#inspiration">Inspiration</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ 
+  <section id="hero">
+    <h1>Jaden Villena</h1>
+    <p>Artist & Designer – Creating visuals that blend imagination with emotion.</p>
+  </section>
+
+  
+  <section id="gallery">
+    <h2>Portfolio</h2>
+    <div class="gallery">
+      <img src="Image1.jpg" alt="1">
+      <img src="Image2.jpg" alt="2">
+      <img src="Image3.jpg" alt="3">
+      <img src="Image4.jpg" alt="4">
+      <img src="Image5.jpg" alt="5">
+      <img src="Image6.jpg" alt="6">
+    </div>
+  </section>
+
+ 
+<section id="about">
+  <div class="about-container">
+    <div class="about-image">
+      <img src="Image7.jpg" alt="Jaden Villena portrait">
+    </div>
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>
+          Born in the Philippines. Son of Joey and Jennifer Villena. I have a sister who's name is Julya. I am the eldest child of my parents. We are currently residing here in the US. I am currently studying Computer Graphic Design in Los Angeles Pacific College. I am currently 21 years of age. Way back, when I was still in the philippines, I used to play competetive volleyball and played almost 100 tournament in my whole career as a player. But since I was a kid, I've always been dreaming on living here in the United states to chase my dream. I've always wanna be a nurse because I like helping people. Ever since my grandfather died on my mothers side, that was 10 years ago. I felt hopeless and my leaving my mother helpless. That's when I knew what I wanna be when I grow up. My Mom and Dad wanted me to be just like my Dad as an Engineer. But I was born into something that I never knew would exist. So in this website, I'm gonna be showing you my biography what my lifestyle look like, what my hobbies are, and what are my inspiration. 
+      </p>
+    </div>
+  </div>
+</section>
+
+<style>
+  #about {
+    padding: 60px;
+    background: #f9f9f9;
+  }
+
+  .about-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+    flex-wrap: wrap;
+  }
+
+  .about-image img {
+    width: 280px;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  }
+
+  .about-text {
+    flex: 1;
+    min-width: 280px;
+    text-align: left;
+  }
+
+  .about-text h2 {
+    margin-bottom: 15px;
+  }
+
+  .about-text p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+</style>
+
+
+  
+  <section id="geography">
+    <h2>Geography</h2>
+    <p>
+     Originally, I was born in the Philippines, city of Lipa. Almost my whole life, that is 17 years. Even until now I still feel the connection of that place because I made a lot of memories, friends, troubles, experiences, that made the person who I am today. Lipa City is a landlocked city located in the province of Batangas, within the CALABARZON Region (Region IV-A) of the Philippines. It lies in the southern part of Luzon Island, about 78 kilometers south of Manila. The city covers a land area of approximately 20,940 hectares, making it one of the largest cities in Batangas in terms of territory.
+The city is bounded by several municipalities: Sto. Tomas and Malvar to the north, Padre Garcia and San Jose to the east, Ibaan to the south, and Cuenca and Mataas na Kahoy to the west.
+Lipa sits on an elevated plateau at about 1,025 feet (312 meters) above sea level, which gives it a cooler climate compared to neighboring lowland towns. The terrain is generally rolling, with fertile volcanic soil due to its proximity to Taal Volcano and other volcanic features of Batangas. This makes the city an ideal area for agriculture, especially coffee, fruits, and vegetables.
+Because of its strategic location, Lipa is considered a gateway city connecting Batangas to Cavite, Laguna, and Quezon provinces. Major highways such as the Southern Tagalog Arterial Road (STAR Tollway) pass through Lipa, making it a key center for commerce, education, and transport in the region.
+    </p>
+  </section>
+
+  
+  <section id="lifestyle">
+    <h2>Lifestyle</h2>
+    <p>
+     When I was still in the Philippines I used to play competetive sport (Volleyball). But now, I like going to the gym, play basketball, play golf. Since half of my life I was very competetive, Its just in my nature to be physically active. In sense of boredom, but I just wanna do the things I love. I think it really helps me physically too but it really help my Mental Health too. Because whenever I play I used to miss the thrill, the adrenaline, the competetiveness, and most especially winning. 
+    </p>
+  </section>
+
+  
+  <section id="inspiration">
+    <h2>Inspiration</h2>
+    <p>
+    In terms of inspiration, a lot of things inspires me. It includes myself, my family, my friends, people in social media. But really, if you are gonna ask me who inspires me is MYSELF. The thing is in life if you don't inspire yourself who are you really wanna be. Do you wanna be a person like you follow in Instagram, or you wanna be the best version of yourself and be unique in a lot of ways. For me inspiring yourself everyday with the things you do is the most rewarding feeling you could ask for. All of the people have their own journey so why would you compare yourself to other people. Trusting your own journey and learning from all the mistakes you do in the process is how you get better in all aspects of your life. Life is a journey. Yes inspiration from other people could be a good thing, but at the end of the day the only person who's gonna help you prosper is YOURSELF. No matter what you do, the only person who's gonna benefit from all those work you do is YOU. 
+    </p>
+  </section>
+
+  
+  <section id="contact">
+    <h2>Contact</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea rows="5" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+ 
+  <footer>
+    &copy; 2025 Jaden Villena | Portfolio Website
+  </footer>
+</body>
+
+</html>
